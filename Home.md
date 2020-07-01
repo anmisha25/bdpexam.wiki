@@ -25,6 +25,10 @@ Query 6: Displaying restaurants that are delivering online currently.
 Query 7: facet on the country codes.
 ![](https://github.com/anmisha25/bdpexam/blob/master/examquery7-1.PNG)
 ![](https://github.com/anmisha25/bdpexam/blob/master/examquery7-2.PNG)
+Query 8: Displaying restaurants that have ratings more than 4.5 in both Hyderabad and Bangalore.
+![](https://github.com/anmisha25/bdpexam/blob/master/examquery8.PNG)
+Query 9: Displaying latitudes and longitudes of the restaurants having seafood cuisine in india.
+ 
 
 
 
