@@ -31,6 +31,7 @@ Query 9: Displaying latitudes and longitudes of the restaurants having seafood c
 ![](https://github.com/anmisha25/bdpexam/blob/master/examquery9.PNG)
 Query 10: Displaying restaurants that are not rated or low rated are displayed below.
 ![](https://github.com/anmisha25/bdpexam/blob/master/examquery10.PNG)
+# part-4: IDEA OF THE PROJECT
 
  
 
