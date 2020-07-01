@@ -10,8 +10,12 @@ Next we add the required fields to the schema.xml and it goes as below.
 ![](https://github.com/anmisha25/bdpexam/blob/master/exam3schema.PNG)
 Now we copy csv file and then paste to the solr collection to load the data.
 ![](https://github.com/anmisha25/bdpexam/blob/master/exam2dataload.PNG)
-Q1)Displaying all the restaurants with japanese cuisine.
+Query 1: Displaying all the restaurants with japanese cuisine.
 ![](https://github.com/anmisha25/bdpexam/blob/master/examquery1.PNG)
+Query 2: Displaying the restaurants name and their cities with the indian currency and average cost is between 300 to 700.
+![](https://github.com/anmisha25/bdpexam/blob/master/examquery2.PNG)
+Query 3: Displaying restaurants name,city,currency and votes of the restaurants whose votes are more than 5000.
+
 
 
 
