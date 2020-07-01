@@ -27,7 +27,10 @@ Query 7: facet on the country codes.
 ![](https://github.com/anmisha25/bdpexam/blob/master/examquery7-2.PNG)
 Query 8: Displaying restaurants that have ratings more than 4.5 in both Hyderabad and Bangalore.
 ![](https://github.com/anmisha25/bdpexam/blob/master/examquery8.PNG)
-Query 9: Displaying latitudes and longitudes of the restaurants having seafood cuisine in india.
+Query 9: Displaying latitudes and longitudes of the restaurants having seafood cuisine in India.
+![](https://github.com/anmisha25/bdpexam/blob/master/examquery9.PNG)
+Query 10: Displaying restaurants that are not rated or low rated are displayed below.
+
  
 
 
