@@ -24,6 +24,8 @@ Query 6: Displaying restaurants that are delivering online currently.
 ![](https://github.com/anmisha25/bdpexam/blob/master/examquery6.PNG)
 Query 7: facet on the country codes.
 ![](https://github.com/anmisha25/bdpexam/blob/master/examquery7-1.PNG)
+![](https://github.com/anmisha25/bdpexam/blob/master/examquery7-2.PNG)
+
 
 
 
