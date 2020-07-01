@@ -19,6 +19,7 @@ Query 3: Displaying restaurants name,city,currency and votes of the restaurants 
 Query 4: Displaying restaurants which have rating texts as very good.
 ![](https://github.com/anmisha25/bdpexam/blob/master/examquery4.PNG)
 Query 5: Displaying restaurants having ratings greater than 4 and votes greater than 5000.
+![](https://github.com/anmisha25/bdpexam/blob/master/examquery5.PNG)
 
 
 
