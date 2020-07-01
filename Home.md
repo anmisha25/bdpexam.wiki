@@ -6,5 +6,8 @@ First create a schema and collection for zomato data set.
 4)solrctl collection --create zomato_1
 This looks like below picture.
 ![](https://github.com/anmisha25/bdpexam/blob/master/examss1.PNG)
+Next we add the required fields to the schema.xml and it goes as below.
+![](https://github.com/anmisha25/bdpexam/blob/master/exam3schema.PNG)
+
 
  
