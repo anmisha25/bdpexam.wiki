@@ -15,6 +15,11 @@ Query 1: Displaying all the restaurants with japanese cuisine.
 Query 2: Displaying the restaurants name and their cities with the indian currency and average cost is between 300 to 700.
 ![](https://github.com/anmisha25/bdpexam/blob/master/examquery2.PNG)
 Query 3: Displaying restaurants name,city,currency and votes of the restaurants whose votes are more than 5000.
+![](https://github.com/anmisha25/bdpexam/blob/master/examquery3.PNG)
+Query 4: Displaying restaurants which have rating texts as very good.
+![](https://github.com/anmisha25/bdpexam/blob/master/examquery4.PNG)
+Query 5: Displaying restaurants having ratings greater than 4 and votes greater than 5000.
+
 
 
 
