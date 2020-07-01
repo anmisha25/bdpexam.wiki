@@ -8,6 +8,9 @@ This looks like below picture.
 ![](https://github.com/anmisha25/bdpexam/blob/master/examss1.PNG)
 Next we add the required fields to the schema.xml and it goes as below.
 ![](https://github.com/anmisha25/bdpexam/blob/master/exam3schema.PNG)
+Now we copy csv file and then paste to the solr collection to load the data.
+![](https://github.com/anmisha25/bdpexam/blob/master/exam2dataload.PNG)
+
 
 
  
