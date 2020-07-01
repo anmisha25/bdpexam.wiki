@@ -30,6 +30,7 @@ Query 8: Displaying restaurants that have ratings more than 4.5 in both Hyderaba
 Query 9: Displaying latitudes and longitudes of the restaurants having seafood cuisine in India.
 ![](https://github.com/anmisha25/bdpexam/blob/master/examquery9.PNG)
 Query 10: Displaying restaurants that are not rated or low rated are displayed below.
+![](https://github.com/anmisha25/bdpexam/blob/master/examquery10.PNG)
 
  
 
