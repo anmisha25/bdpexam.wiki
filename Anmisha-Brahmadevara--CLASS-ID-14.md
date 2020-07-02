@@ -40,7 +40,7 @@ Query 10: Displaying restaurants that are not rated or low rated are displayed b
 ## portion of the project I worked on
 ### I worked on problem 3 solr usecase. Writing queries on given zomato dataset and filtering the restaurants by their ratings,average costs,locations and votings for a given restaurant.
 ## Challenges faced during the project
-###I faced a bit of challenge during the queries and in schema changes,Initially i did it wrong then corrected it.
+### I faced a bit of challenge during the queries and in schema changes,Initially i did it wrong then corrected it.
 ## Integrations
 ### we all worked on our parts individually so there is no scope of integration.
 
