@@ -31,6 +31,11 @@ Query 9: Displaying latitudes and longitudes of the restaurants having seafood c
 ![](https://github.com/anmisha25/bdpexam/blob/master/examquery9.PNG)
 Query 10: Displaying restaurants that are not rated or low rated are displayed below.
 ![](https://github.com/anmisha25/bdpexam/blob/master/examquery10.PNG)
+problem statement2:
+reducer side:
+![](https://github.com/anmisha25/bdpexam/blob/master/reducer.txt)
+
+
 # part-4:
 ##  Idea of the project:
 ### The idea of the project is to study and execute Mapreduce on given data like Facebook friends list, Youtube data set analysis and on zomato queries using solr and hive.
