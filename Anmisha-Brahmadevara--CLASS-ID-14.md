@@ -34,6 +34,7 @@ Query 10: Displaying restaurants that are not rated or low rated are displayed b
 problem statement2:
 reducer side:
 ![](https://github.com/anmisha25/bdpexam/blob/master/reducer.txt)
+![](https://github.com/anmisha25/bdpexam/blob/master/reducer.PNG)
 
 
 # part-4:
