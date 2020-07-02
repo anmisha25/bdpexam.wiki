@@ -31,7 +31,18 @@ Query 9: Displaying latitudes and longitudes of the restaurants having seafood c
 ![](https://github.com/anmisha25/bdpexam/blob/master/examquery9.PNG)
 Query 10: Displaying restaurants that are not rated or low rated are displayed below.
 ![](https://github.com/anmisha25/bdpexam/blob/master/examquery10.PNG)
-# part-4: IDEA OF THE PROJECT
+# part-4:
+##  Idea of the project:
+### The idea of the project is to study and execute Mapreduce on given data like Facebook friends list, Youtube data set analysis and on zomato queries using solr and hive.
+
+## Usage of the project.
+### On youtube,when people upload different categories of videos,we can filter them according to the uploaded category,watched category and highest rated category of videos for processing of recommendations.And when it comes to facebook, we can look at our friend's mutual friends list and gets updated based on increasing connections.And In case of Zomato,we can look into different patterns of data by querying the given Zomato Dataset.
+## portion of the project I worked on
+### I worked on problem 3 solr usecase. Writing queries on given zomato dataset and filtering the restaurants by their ratings,average costs,locations and votings for a given restaurant.
+## Challenges faced during the project
+###  
+
+
 
  
 
